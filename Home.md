@@ -1,3 +1,3 @@
-# An Introduction to Scientific Domain Insight Graphs (SciDIG)
+# Scientific Domain Insight Graphs (SciDIG)
 
  

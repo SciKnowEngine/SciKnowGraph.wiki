@@ -1,0 +1,50 @@
+Here we describe initial KEfED modeling efforts restricted to a set of four papers that are curated into the IEDB. This provides the initial models that we will then attempt to model in a KEfED-enabled OBI-derived formalism.   
+
+# Initial papers
+
+* [PMID 9499101](http://europepmc.org/articles/PMC109540/)
+    * Figures 3 and 4, Table 3 challenge assay after immunization (BCell Assay)
+* [PMID 19224639](http://europepmc.org/articles/PMC2759087)
+    * Figure 1C and Supporting Information Table 1 challenge assay after immunization
+* [PMID 14671086](http://europepmc.org/articles/PMC303425)
+    * Figure 1 antigen processing assay
+* [PMID 16982895](http://www.jimmunol.org/content/177/7/4577)
+    * Table 1 and Figures 1, 2, 3, 4 and 5 x-ray crystallography assay
+
+We will initially focus on Richardson et al 1998 (PMID 9499101) to flesh out in detail.
+
+# Modeling the workflow in the paper itself 
+
+**Richardson et al 1998 - Fig 3 + 4**
+
+![KEfED model](documents/9499101-fig3+4-kefed.png)
+[\[pdf\]](documents/9499101-fig3+4-kefed.pdf)
+
+In discussion with Bjoern and the IEDB team, we need to tailor he model more precisely to the existing representation in IEDB. This includes referring to these elements from IEDB.
+
+1. Record for the paper: (http://www.iedb.org/reference/1006618)
+1. Record for the assay: (http://www.iedb.org/assay/1509122)
+1. Record for the epiptope: (http://www.iedb.org/epitope/53122)
+1. Note that we also want to frame our representation of the assays we are using directly to the structure of the 'Assay Finder' elements in the IEDB interface. 
+
+# Modeling the workflow to emulate IEDB
+
+We redesigned this following feedback in order to match the existing design of the data in IEDB:
+
+![KEfED model](documents/9499101-fig3+4-v2-kefed_model.png)
+[\[pdf\]](documents/9499101-fig3+4-v2-kefed_model.pdf)
+
+One of the goals of this modeling work is also to add a 'part-of' relationship where a subsection of a more fine-grained model can be incorporated into a single process. It is currently unclear how to effectively model that in OBI.
+
+![KEfED model](documents/9499101-fig3+4-v2a-kefed_model.png)
+[\[pdf\]](documents/9499101-fig3+4-v2a-kefed_model.pdf)
+
+Finally, when we add representations for all the variables and measurements for this specific experiment, the design looks like this:
+
+![KEfED model](documents/pmid9499101-f2+3+4+5.svg.jpg)
+[\[pdf\]](documents/pmid9499101-f2+3+4+5.svg.pdf)
+
+
+
+
+

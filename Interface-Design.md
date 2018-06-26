@@ -1,1 +1,0 @@
-![mockup](documents/manualMockupOfDashboard.png)

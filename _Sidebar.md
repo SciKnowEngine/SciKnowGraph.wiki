@@ -12,6 +12,6 @@
     * *[KEfED OBI Model](KEfED-OBI-Model)*
         * [OBI Notes](OBI-Notes)
     * *[IEDB Karma Modeling](IEDB-Database-Karma-Modeling-Notes)*
-* **[Domain specific reasoning models](DSRMs)
-    * **[NeuDIGs](NeuDIGs)**
+* **[Domain specific reasoning models](DSRMs)**
+    * *[NeuDIGs](NeuDIGs)*
 * **[Coding Notes](Coding-Notes)**

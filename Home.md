@@ -1,4 +1,4 @@
-This is a wiki page to act as an ongoing lab-notebook for ongoing work about ontologies and representation being developed for Scientific Domain Insight Graphs ('SciDIG') at ISI. 
+This is a wiki page to act as an ongoing lab-notebook for ongoing work about ontologies and representation being developed for Scientific Knowledge Graphs ('SciKnowGraph') at USC/ISI. 
 
 This is intended as a living document to serve as a detailed record of the work being done (so that we can come back to it after a couple of months have passed and remember clearly what we did), a framework for conceptualizing and organizing our work in a coordinated way and a method of communicating between members of the team. 
 
